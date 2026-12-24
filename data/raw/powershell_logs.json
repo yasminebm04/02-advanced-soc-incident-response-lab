@@ -1,0 +1,19 @@
+
+[
+    {
+        "timestamp": "2026-12-17T09:04:00",
+        "event_type": "powershell_suspicious",
+        "username": "admin",
+        "hostname": "WORKSTATION-01",
+        "command": "EncodedCommand",
+        "source_ip": "192.0.2.45"
+    },
+    {
+        "timestamp": "2026-12-17T09:06:00",
+        "event_type": "powershell_suspicious",
+        "username": "admin",
+        "hostname": "WORKSTATION-01",
+        "command": "DownloadString",
+        "source_ip": "192.0.2.45"
+    }
+]

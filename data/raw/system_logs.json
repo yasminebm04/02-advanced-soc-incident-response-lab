@@ -1,0 +1,17 @@
+
+[
+    {
+        "timestamp": "2026-12-17T09:07:00",
+        "event_type": "privilege_escalation",
+        "username": "admin",
+        "hostname": "WORKSTATION-01",
+        "details": "Simulated privilege escalation"
+    },
+    {
+        "timestamp": "2026-12-17T09:08:00",
+        "event_type": "account_created",
+        "username": "new_user",
+        "hostname": "WORKSTATION-01",
+        "details": "New local account created"
+    }
+]

@@ -1,0 +1,45 @@
+
+[
+    {
+        "timestamp": "2026-12-17T09:00:00",
+        "event_type": "login_failed",
+        "username": "admin",
+        "source_ip": "192.0.2.45",
+        "hostname": "WORKSTATION-01"
+    },
+    {
+        "timestamp": "2026-12-17T09:01:00",
+        "event_type": "login_failed",
+        "username": "admin",
+        "source_ip": "192.0.2.45",
+        "hostname": "WORKSTATION-01"
+    },
+    {
+        "timestamp": "2026-12-17T09:02:00",
+        "event_type": "login_failed",
+        "username": "admin",
+        "source_ip": "192.0.2.45",
+        "hostname": "WORKSTATION-01"
+    },
+    {
+        "timestamp": "2026-12-17T09:03:00",
+        "event_type": "login_failed",
+        "username": "admin",
+        "source_ip": "192.0.2.45",
+        "hostname": "WORKSTATION-01"
+    },
+    {
+        "timestamp": "2026-12-17T09:04:00",
+        "event_type": "login_failed",
+        "username": "admin",
+        "source_ip": "192.0.2.45",
+        "hostname": "WORKSTATION-01"
+    },
+    {
+        "timestamp": "2026-12-17T09:05:00",
+        "event_type": "login_success",
+        "username": "admin",
+        "source_ip": "192.0.2.45",
+        "hostname": "WORKSTATION-01"
+    }
+]
