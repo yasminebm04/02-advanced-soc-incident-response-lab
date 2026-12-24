@@ -261,3 +261,20 @@ All security events and IP addresses used in the laboratory are simulated. No re
 Cybersecurity & Ethical Hacking Student
 
 Interested in SOC operations, threat detection, incident response and defensive security.
+
+## Screenshots
+
+### Main Execution
+![Main Execution](screenshots/main-execution.png)
+
+### SOC Detection Results
+![SOC Detection Results](screenshots/main-execution2.png)
+
+### Additional Execution Results
+![Additional Execution](screenshots/main-execution3.png)
+
+### Incident Report
+![Incident Report](screenshots/incident-reports.png)
+
+### Automated Tests
+![Test Results](screenshots/test-results.png)
