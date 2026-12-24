@@ -167,7 +167,7 @@ The main incident is classified as:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/02-advanced-soc-incident-response-lab.git
+git clonehttps://github.com/yasminebm04/02-advanced-soc-incident-response-lab.git
 cd 02-advanced-soc-incident-response-lab
 ```
 
